@@ -1,0 +1,9 @@
+{
+  "version": "2.5",
+  "versionCode": 23,
+  "notes": "新增手动检查更新：设置页点按钮查新版，下载走不用 VPN 的镜像地址。平时不联网。",
+  "apk": "https://gh-proxy.com/https://github.com/feiyue20261124-ops/guanlizijin/releases/download/v2.5/zhangmi-2.5.apk",
+  "pc": "https://gh-proxy.com/https://github.com/feiyue20261124-ops/guanlizijin/releases/download/v2.5/zhangmi-2.5-PC-Windows.zip",
+  "apkMd5": "6cb9830de8d2fb4a91d526780c4795f0",
+  "pcMd5": "f375c7a80efc13e21856d8d7007a0454"
+}
